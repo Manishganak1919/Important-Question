@@ -1,0 +1,66 @@
+_____________________________________________________________________________________________
+
+                                 DSA INTERVIEW QUESTION
+_____________________________________________________________________________________________
+
+1. Write a Program to check given year is Leap Year or not without using modulus (%) operator.
+2. How can you determine whether a number is even or odd without using the modulus operator (%).
+3. Write a program to print numbers from 1 to 100 without using loops.
+4. How to print “Hello World!” without using the print statement.
+5. Prime Number Program.
+6. Factorial number Program.
+7. Add two numbers without using ‘+’ operator.
+8. Write a program that finds the length of a string without using the len() function.
+9. Find the second largest number in a list without sorting.
+10. How to reverse a string without using built-in string reversal functions.
+11. How would you generate random numbers in a program without utilizing the random module?
+12. Determine if a string is palindrome without using built-in methods or slicing.
+13. Write a program that prints numbers from 1 to n:
+      For multiples of 3, print “Fizz” instead of the number
+      For multiples of 5, print “Buzz” instead of the number
+      For numbers that are multiples of both 3 and 5, print “FizzBuzz”
+      Don’t use Modulus operator or Conditional Statements.
+14. Divide two integers without using multiplication, division and mod operator and any built-in methods.
+15. Write a program to print 1 to n number of * like below pattern
+     *
+     **
+     ***
+     ****
+     *****
+     ******
+     *******
+16. Perform Addition and Subtraction of two numbers without using arithmetic operators.
+17. Fibonacci series.
+18. Fibonacci series without recursion.
+19. The given number is Armstrong Number or Not.
+20. Given number is Perfect or not (perfect number means a positive integer that is equal to the sum of its positive divisors).
+21. Swapping of 2 numbers without using third number.
+22. Harshad Number Program (An integer number in base 10 which is divisible by the sum of its digits is said to be a Harshad Number).
+23. Write a program that takes a string as input and returns its middle term(s).
+24. Program to convert Decimal to Binary.
+25. Write a program to check if a string has a number or not without using Built-in string methods.
+26. Convert the string into integer, without using the built-in int() function.
+27. In a cricket match, the batting team is scoring runs with some run rate. The match is for 20 overs. Write a program to find the total runs scored by the batting.
+28. A run is a bus conductor. His ticket machine is printing numbers in reverse order due to a technical glitch. As a Programmer on the bus, you are asked to help him by creating a program to display the numbers correctly.
+29. Implement the ternary operator without using conditional statements.
+30. Write a function to check if two strings are Anagrams without using built-in methods or Sorting.
+31. Write a program to print numbers from 1 to 100 without using any numbers in the code.
+32. Implement a function to calculate ‘base’ raised to ‘exponent’ without using built-in power functions or operators.
+33. Given an odd length word which should be printed from the middle of the word.
+34. Given ‘n’ pairs of parentheses, write a function to generate all combinations of well-formed parentheses.
+35. Write a program to give the following output for the given input.
+36. Remove unbalanced parentheses in a given expression.
+37. Given an integer N, the task is to convert the given number into words.
+38. To output the given string for the given input which is an integer.
+39. Write a Program to print the following output for the given input. You can assume the string is of odd length.
+40. Given an Integer, the task is to write a program to convert integer to roman.
+41. Write a program to convert a number into a mono-digit number.
+     Conditions:
+     a) You are allowed to add and subtract the consecutive digits (Starting to left).
+     b) You are allowed to do only one operation on a digit.
+     c) You can’t perform any operation on a resultant digit of the previous operation.
+     d) Your code should also find if a given number can’t be converted to a mono-digit number.
+42. You’re given an even number n. (This task requires printing a specific nested numerical pattern).
+43. Write a program to print all permutations of a string.
+44. Write a program to print below the pattern. (This task requires printing a specific 3x3 pattern of numbers).
+45. Given an array of integers `nums` and an integer `target`, return indices of the two numbers such that they add up to target.
